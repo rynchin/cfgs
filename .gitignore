@@ -1,0 +1,14 @@
+# Publish the training source and selected presentation assets.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/src/
+!/src/*.py
+!/slides/
+!/slides/*.pdf
+!/images/
+!/images/metrics/
+!/images/metrics/*.png
+!/images/trees/
+!/images/trees/*.png
