@@ -12,6 +12,14 @@ Python 3.11+ on Linux or macOS. Training defaults to CUDA. Add `--device cpu` fo
 python -m pip install -r requirements.txt
 ```
 
+## Checkpoints and teammate handoff
+
+Seven pretrained models covering both lengths and ambiguity settings, plus depth, repeated-data, and fresh-data comparisons. The pack includes datasets, exact labels, saved probes, evaluation helpers, and slides. [Download pack · 610 MB](https://github.com/rynchin/cfgs/releases/download/teammate-handoff-v1/cfgs-teammate-starter-v1.tar.gz)
+
+Start with the setup instructions, then assign the calibration, grammar-constrained decoding, and causal-intervention tracks. [Quickstart](https://github.com/rynchin/cfgs/releases/download/teammate-handoff-v1/QUICKSTART.md) · [Teammate checklist](https://github.com/rynchin/cfgs/releases/download/teammate-handoff-v1/CHECKLIST.md) · [Checksums](https://github.com/rynchin/cfgs/releases/download/teammate-handoff-v1/SHA256SUMS)
+
+This starter covers grammar draw 0 and model seed 0. Weights support inference and probing, with optimizer-resume state omitted. Downloads require repository read access.
+
 ## Train
 
 Generate both lengths, then train the selected Transformer. Evaluation includes held-out and cross-length oracle KL.
